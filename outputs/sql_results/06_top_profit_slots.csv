@@ -1,0 +1,16 @@
+record_id,market_segment,season,price_eur,units_sold,gross_profit_eur,profit_rank
+BK-03330,Amsterdam - Luxembourg,Peak,98.0,78,4368.0,1
+BK-04981,Amsterdam - Luxembourg,Peak,119.93,54,4208.22,2
+BK-12061,Amsterdam - Luxembourg,Peak,101.75,70,4182.5,3
+BK-03583,Dublin - Amsterdam,Peak,103.31,95,5634.45,1
+BK-03437,Dublin - Amsterdam,Peak,125.84,68,5565.12,2
+BK-03525,Dublin - Amsterdam,Peak,99.96,98,5484.08,3
+BK-09095,Dublin - London,Peak,108.28,60,4216.8,1
+BK-11601,Dublin - London,Peak,112.63,52,3880.76,2
+BK-03391,Dublin - London,Peak,116.89,49,3865.61,3
+BK-10215,European Peak Leisure,Peak,176.0,69,8142.0,1
+BK-02777,European Peak Leisure,Peak,196.43,52,7198.36,2
+BK-12508,European Peak Leisure,Peak,162.96,66,6927.36,3
+BK-12570,London - Frankfurt,Peak,130.97,75,6072.75,1
+BK-14147,London - Frankfurt,Peak,131.48,72,5866.56,2
+BK-05584,London - Frankfurt,Peak,154.54,55,5749.7,3

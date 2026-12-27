@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; }</style>
+<text x="45" y="36" font-size="19.5" font-weight="700" fill="#0b1c36">Dynamic Pricing Delivers +4.9% Gross Profit Lift (+€253k)</text>
+<text x="45" y="57" font-size="12.5" fill="#64748b">Held-out Test Portfolio (n = 3,000 booking slots) | Historical Static vs. ML Dynamic Pricing Gross Profit</text>
+<rect x="618" y="45" width="13" height="13" rx="2" fill="#94a3b8"/>
+<text x="636" y="56" font-size="11.5" font-weight="600" fill="#475569">Historical Static</text>
+<rect x="742" y="45" width="13" height="13" rx="2" fill="#16335e"/>
+<text x="760" y="56" font-size="11.5" font-weight="700" fill="#16335e">ML Dynamic</text>
+<text x="163" y="125.3" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a">European Peak Leisure</text>
+<rect x="175" y="106.3" width="512.6" height="13" rx="3" fill="#94a3b8"/>
+<rect x="175" y="122.3" width="534.8" height="15" rx="3" fill="#16335e"/>
+<text x="717.8" y="133.3" font-size="11.5" font-weight="700" fill="#16335e">€1,522k</text>
+<rect x="808" y="110.3" width="66" height="22" rx="11" fill="#dcfce7"/>
+<text x="841" y="125.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#166534">+4.3%</text>
+<text x="163" y="183.9" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a">London - Frankfurt</text>
+<rect x="175" y="164.9" width="398.4" height="13" rx="3" fill="#94a3b8"/>
+<rect x="175" y="180.9" width="414.5" height="15" rx="3" fill="#16335e"/>
+<text x="597.5" y="191.9" font-size="11.5" font-weight="700" fill="#16335e">€1,180k</text>
+<rect x="808" y="168.9" width="66" height="22" rx="11" fill="#dcfce7"/>
+<text x="841" y="183.9" text-anchor="middle" font-size="11.5" font-weight="700" fill="#166534">+4.0%</text>
+<text x="163" y="242.5" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a">Dublin - Amsterdam</text>
+<rect x="175" y="223.5" width="338.5" height="13" rx="3" fill="#94a3b8"/>
+<rect x="175" y="239.5" width="356.1" height="15" rx="3" fill="#16335e"/>
+<text x="539.1" y="250.5" font-size="11.5" font-weight="700" fill="#16335e">€1,014k</text>
+<rect x="808" y="227.5" width="66" height="22" rx="11" fill="#dcfce7"/>
+<text x="841" y="242.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#166534">+5.2%</text>
+<text x="163" y="301.1" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a">Amsterdam - Luxembourg</text>
+<rect x="175" y="282.1" width="288.0" height="13" rx="3" fill="#94a3b8"/>
+<rect x="175" y="298.1" width="304.9" height="15" rx="3" fill="#16335e"/>
+<text x="487.9" y="309.1" font-size="11.5" font-weight="700" fill="#16335e">€868k</text>
+<rect x="808" y="286.1" width="66" height="22" rx="11" fill="#dcfce7"/>
+<text x="841" y="301.1" text-anchor="middle" font-size="11.5" font-weight="700" fill="#166534">+5.8%</text>
+<text x="163" y="359.7" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a">Dublin - London</text>
+<rect x="175" y="340.7" width="273.8" height="13" rx="3" fill="#94a3b8"/>
+<rect x="175" y="356.7" width="290.1" height="15" rx="3" fill="#16335e"/>
+<text x="473.1" y="367.7" font-size="11.5" font-weight="700" fill="#16335e">€826k</text>
+<rect x="808" y="344.7" width="66" height="22" rx="11" fill="#dcfce7"/>
+<text x="841" y="359.7" text-anchor="middle" font-size="11.5" font-weight="700" fill="#166534">+5.9%</text>
+<line x1="175" y1="92" x2="175" y2="385" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="45" y="426" font-size="11" fill="#64748b">Simulation respects remaining inventory caps &amp; +/-35% competitive price guardrails | Author: Efe Altindag</text>
+</svg>

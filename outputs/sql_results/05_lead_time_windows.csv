@@ -1,0 +1,5 @@
+lead_window,observations,avg_price_eur,avg_units_sold,total_profit_eur
+01. Last-Minute (0-3d),786,118.39,36.01,1918034.84
+02. Short-Lead (4-14d),2701,117.12,31.38,5564034.47
+03. Mid-Lead (15-30d),3957,117.63,26.45,6826829.1
+04. Early-Bird (31+d),7556,117.26,26.21,12862535.79

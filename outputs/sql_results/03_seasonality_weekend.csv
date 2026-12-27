@@ -1,0 +1,7 @@
+season,day_type,observations,avg_price_eur,avg_units_sold,total_profit_eur
+Peak,Weekend,1655,116.72,43.46,4677469.28
+Peak,Weekday,3229,117.64,36.04,7657795.95
+Shoulder,Weekend,1924,117.0,29.03,3640266.11
+Shoulder,Weekday,3693,118.09,23.94,5816875.46
+Low,Weekend,1508,117.03,21.03,2057197.34
+Low,Weekday,2991,117.06,17.22,3321830.06

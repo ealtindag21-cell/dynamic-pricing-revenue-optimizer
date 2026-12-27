@@ -1,0 +1,55 @@
+{
+  "commercial_kpi": {
+    "total_listings": 15000,
+    "total_units_sold": 415784,
+    "avg_price_eur": 117.39,
+    "total_revenue_eur": 46472076.2,
+    "total_gross_profit_eur": 27171434.2,
+    "gross_margin_pct": 58.47
+  },
+  "demand_model_test": {
+    "r2_score": 0.8628,
+    "mae_units": 3.41,
+    "mape_pct": 11.86,
+    "estimated_base_elasticity": -1.581
+  },
+  "dynamic_pricing_simulation_test_3000_slots": {
+    "static_gross_profit_eur": 5156175.52,
+    "dynamic_gross_profit_eur": 5409260.33,
+    "incremental_profit_lift_eur": 253084.82,
+    "profit_lift_pct": 4.91,
+    "full_portfolio_annualised_lift_est_eur": 1265424.09
+  },
+  "segment_lift": [
+    {
+      "segment": "European Peak Leisure",
+      "static_profit_k": 1459.2,
+      "dynamic_profit_k": 1522.3,
+      "lift_pct": 4.3
+    },
+    {
+      "segment": "London - Frankfurt",
+      "static_profit_k": 1134.0,
+      "dynamic_profit_k": 1179.8,
+      "lift_pct": 4.0
+    },
+    {
+      "segment": "Dublin - Amsterdam",
+      "static_profit_k": 963.6,
+      "dynamic_profit_k": 1013.7,
+      "lift_pct": 5.2
+    },
+    {
+      "segment": "Amsterdam - Luxembourg",
+      "static_profit_k": 819.9,
+      "dynamic_profit_k": 867.8,
+      "lift_pct": 5.8
+    },
+    {
+      "segment": "Dublin - London",
+      "static_profit_k": 779.5,
+      "dynamic_profit_k": 825.7,
+      "lift_pct": 5.9
+    }
+  ]
+}
